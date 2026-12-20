@@ -109,3 +109,5 @@ Thumbs.db
 __pycache__/
 *.pyc
 *.mp4
+# Python packaging metadata
+*.egg-info/

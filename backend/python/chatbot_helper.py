@@ -1,12 +1,15 @@
 import numpy as np
 import preprocessor
 import pandas as pd
+from pathlib import Path
 from flask import jsonify
 
 
 
-df = pd.read_csv('/Users/harshpratapsingh/Documents/ML-Projects/olympics-eda-chatbot/backend/python/data/athlete_events.csv')
-region_df = pd.read_csv('/Users/harshpratapsingh/Documents/ML-Projects/olympics-eda-chatbot/backend/python/data/noc_regions.csv')
+DATA_DIR = Path(__file__).resolve().parent / 'data'
+
+df = pd.read_csv(DATA_DIR / 'athlete_events.csv')
+region_df = pd.read_csv(DATA_DIR / 'noc_regions.csv')
 
 df = preprocessor.preprocess(df,region_df)
 

@@ -1,6 +1,6 @@
 require('dotenv').config();
 const express = require('express');
-const fetch = require('node-fetch');
+// Uses the built-in fetch available in Node.js 18+
 const path = require('path');
 
 const pythonBackendUrl = process.env.PYTHON_BACKEND_URL;
